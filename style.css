@@ -7,7 +7,6 @@ a, button { color: inherit; font-weight: bold; }
 nav a { text-decoration: none; }
 nav a:hover, footer a:hover { color: #b72133; text-decoration: underline; }
 .brand { margin-right: auto; font-size: 19px; }
-.brand b { background: #b72133; color: white; padding: 7px; margin-right: 6px; font-family: Georgia, serif; }
 .hero { display: grid; grid-template-columns: 58% 42%; align-items: center; padding: 70px 0; }
 .hero p { max-width: 510px; font-size: 19px; margin-bottom: 28px; }
 svg { width: 100%; }
@@ -27,6 +26,7 @@ article { background: white; border: 1px solid #ddd8ce; border-top: 4px solid #b
 article p { margin-bottom: 0; }
 #advice { background: #f4eee1; padding: 5%; font: 20px/1.6 Georgia, serif; }
 #advice p { max-width: 740px; }
+#quiz > p { margin-bottom: 28px; }
 fieldset { padding: 0; border: none; margin: 0 0 25px; }
 legend { font-weight: bold; }
 label { display: block; padding: 4px 0; cursor: pointer; }

@@ -2,9 +2,9 @@ const quiz = document.querySelector("form");
 const result = document.querySelector("#result");
 
 const ideas = {
-  mentor: "Try mentoring. This week, ask a classmate if they want to work through a tricky problem together. Let them try the next one.",
-  welcome: "Help someone feel welcome. At your next meeting, introduce yourself to someone new and invite them to sit with you.",
-  organize: "Start a tradition. Ask your group to spend the first five minutes of each meeting pairing up new and returning members."
+  mentor: "Next time you help someone, show them the step that confused you and let them try the next one. Ask how they’d explain it to somebody else.",
+  welcome: "When the teacher says to find a partner, look up before turning to your usual friend. If someone’s still looking around, ask if they want to pair up.",
+  organize: "Put the next meeting time, room number, and what to bring in one message. Pin it so nobody has to scroll through fifty replies to find it."
 };
 
 quiz.addEventListener("submit", function (event) {

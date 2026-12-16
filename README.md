@@ -1,13 +1,11 @@
-# What Will You Leave Behind?
+# The Unofficial Freshman Guide
 
-A freshman guide for Cheshire High School by the Wellness 12 project team.
+A short guide to the parts of high school that can feel awkward at first. The idea behind the legacy project is simple. A small change, like keeping meeting details up to date, can still help people after you graduate.
 
 Open index.html in a browser. No installation or internet connection is needed.
 
-- Edit index.html to change the advice and quiz questions.
-- Edit style.css to change colors and layout.
-- Edit script.js to change the three quiz results. Answers stay on the page and are never saved.
+- Edit index.html for the examples and quiz questions.
+- Edit style.css for the layout and colors.
+- Edit script.js for the three quiz results.
 
-## Before sharing with freshmen
-
-Have each teammate add a real example to the draft letter. Ask a freshman to try the quiz and name one action they would take. Record their feedback for the presentation and ask a teacher about sharing the guide at orientation.
+Two matching answers determine the suggestion. If all three differ, the last answer decides. The quiz does not collect or save answers.

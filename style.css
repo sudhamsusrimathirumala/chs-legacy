@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fffcf5; color: #242433; font: 17px/1.6 Arial, sans-serif; }
+nav, main, footer { width: min(1080px, 90%); margin: auto; }
+header { background: white; border-bottom: 1px solid #ddd8ce; }
+nav, footer { display: flex; align-items: center; gap: 28px; padding: 20px 0; font-size: 15px; }
+a, button { color: inherit; font-weight: bold; }
+nav a { text-decoration: none; }
+nav a:hover, footer a:hover { color: #b72133; text-decoration: underline; }
+.brand { margin-right: auto; font-size: 19px; }
+.brand b { background: #b72133; color: white; padding: 7px; margin-right: 6px; font-family: Georgia, serif; }
+.hero { display: grid; grid-template-columns: 58% 42%; align-items: center; padding: 70px 0; }
+.hero p { max-width: 510px; font-size: 19px; margin-bottom: 28px; }
+svg { width: 100%; }
+small { color: #a51d2d; text-transform: uppercase; font-size: 13px; letter-spacing: 1.5px; font-weight: bold; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.06; }
+h1 { font-size: clamp(44px, 7vw, 86px); margin: 18px 0; letter-spacing: -.045em; }
+em { color: #b72133; }
+h2 { font-size: clamp(32px, 4vw, 46px); margin: 12px 0 28px; }
+h3 { font-size: 25px; margin: 0; }
+button { cursor: pointer; background: none; border: none; font-size: 16px; padding: 12px; }
+.button { display: inline-block; background: #b72133; color: white; padding: 12px 22px; border-radius: 6px; text-decoration: none; font: bold 16px/1.5 Arial, sans-serif; }
+.button:hover { background: #881526; }
+section, footer { border-top: 1px solid #d8d3ca; }
+section { padding: 50px 0; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+article { background: white; border: 1px solid #ddd8ce; border-top: 4px solid #b72133; padding: 24px; }
+article p { margin-bottom: 0; }
+#advice { background: #f4eee1; padding: 5%; font: 20px/1.6 Georgia, serif; }
+#advice p { max-width: 740px; }
+fieldset { padding: 0; border: none; margin: 0 0 25px; }
+legend { font-weight: bold; }
+label { display: block; padding: 4px 0; cursor: pointer; }
+input { accent-color: #b72133; margin-right: 8px; }
+#result:not(:empty) { padding: 20px; background: #f4eee1; border-left: 4px solid #b72133; }
+footer { justify-content: space-between; }
+@media (max-width: 750px) {
+  nav { flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; }
+  .brand { width: 100%; }
+  .hero, .cards { grid-template-columns: 1fr; }
+  .hero { padding: 36px 0 20px; }
+  svg { width: 65%; margin: 20px auto 0; }
+  section { padding: 32px 0; }
+  footer { font-size: 13px; }
+}
